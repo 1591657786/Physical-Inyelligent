@@ -1,0 +1,36 @@
+
+[01-delay] python replay.py --generate
+Fitted delay (ms): 40
+nominal: joint RMSE 0.04971 rad, TCP mean 19.20 mm, P95 39.51 mm
+fitted: joint RMSE 0.00190 rad, TCP mean 0.87 mm, P95 1.64 mm
+PASS calibration.csv (600 rows)
+PASS holdout.csv (600 rows)
+PASS fit.csv (13 rows)
+PASS errors.csv (600 rows)
+
+[02-feedback] python loop.py
+Shadow twin delay from calibration: 40 ms
+baseline: final 1 s mean target error 8.517 mm, twin gap 8.517 mm
+corrected: final 1 s mean target error 0.056 mm, twin gap 8.529 mm
+Estimated servo offsets [rad]: [ 0.025 -0.012]
+new_goal_before: final 1 s mean target error 0.002 mm, twin gap 8.266 mm
+new_goal_after: final 1 s mean target error 0.002 mm, twin gap 0.000 mm
+PASS baseline.csv (600 rows)
+PASS corrected.csv (600 rows)
+PASS new_goal_before.csv (600 rows)
+PASS new_goal_after.csv (600 rows)
+
+[03-command-switch] python compare.py
+Environment Linux 3.12.3 3.3.7 2.2.6
+compare.py ec833a7097621e60f2235dd9269caaae557be274d58737262aeeac80457ee21e
+arm.xml cda4fcb5b0f13646b5d40739ec2779ba5f39b57ab438a3974664f40a954edc18
+A mean @700ms, @2500ms, first second [136.2972 135.2011 135.4819]
+B mean @700ms, @2500ms, first second [6.19098e+01 6.00000e-04 9.12744e+01]
+C mean @700ms, @2500ms, first second [135.1965 135.2011 134.1565]
+D mean @700ms, @2500ms, first second [ 0.1318  0.     44.5319]
+B @700ms across delays [1.318000e-01 1.229300e+00 1.003320e+01 8.289980e+01 1.385823e+02
+ 1.385823e+02]
+D @700ms across delays [0.1318 0.1318 0.1318 0.1318 0.1318 0.1318]
+PASS metrics.csv (144 rows)
+
+PASS all three offline experiments

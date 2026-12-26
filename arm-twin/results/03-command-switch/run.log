@@ -1,0 +1,10 @@
+Environment Windows 3.12.16 3.3.7 2.2.6
+compare.py ec833a7097621e60f2235dd9269caaae557be274d58737262aeeac80457ee21e
+arm.xml cda4fcb5b0f13646b5d40739ec2779ba5f39b57ab438a3974664f40a954edc18
+A mean @700ms, @2500ms, first second [136.2972 135.2011 135.4819]
+B mean @700ms, @2500ms, first second [6.19098e+01 6.00000e-04 9.12744e+01]
+C mean @700ms, @2500ms, first second [135.1965 135.2011 134.1565]
+D mean @700ms, @2500ms, first second [ 0.1318  0.     44.5319]
+B @700ms across delays [1.318000e-01 1.229300e+00 1.003320e+01 8.289980e+01 1.385823e+02
+ 1.385823e+02]
+D @700ms across delays [0.1318 0.1318 0.1318 0.1318 0.1318 0.1318]

@@ -1,0 +1,24 @@
+<mujoco model="planar_2R">
+  <compiler angle="radian"/>
+  <option timestep="0.002" integrator="implicitfast"/>
+  <default>
+    <joint type="hinge" axis="0 0 1" range="-2 2" damping="0.15" armature="0.02"/>
+    <geom type="capsule" size="0.018" rgba=".19 .31 .53 1"/>
+  </default>
+  <worldbody>
+    <geom type="plane" size="1 1 .01" rgba=".85 .88 .94 1"/>
+    <body name="upper" pos="0 0 .1">
+      <joint name="shoulder"/>
+      <geom fromto="0 0 0 .25 0 0" mass=".55"/>
+      <body name="lower" pos=".25 0 0">
+        <joint name="elbow"/>
+        <geom fromto="0 0 0 .2 0 0" mass=".35" rgba=".04 .59 .53 1"/>
+        <site name="tcp" pos=".2 0 0" size=".013" rgba="1 .4 .15 1"/>
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <position joint="shoulder" kp="48" kv="3.8"/>
+    <position joint="elbow" kp="32" kv="1.8"/>
+  </actuator>
+</mujoco>

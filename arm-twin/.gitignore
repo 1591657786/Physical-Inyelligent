@@ -1,0 +1,6 @@
+/.venv/
+/runs/
+__pycache__/
+*.py[cod]
+/src/*.csv
+/tools/_deps/
