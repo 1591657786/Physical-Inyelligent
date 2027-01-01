@@ -1,0 +1,84 @@
+{
+  "source": "Original WSL Ollama responses, input hashes, HTTP times, actions and episode scores. Replayed trajectories and images. Delay injection reuses recorded responses.",
+  "kernel": "6.6.87.2-microsoft-standard-WSL2",
+  "python": "3.12.3",
+  "numpy": "2.2.6",
+  "mujoco": "3.3.7",
+  "pillow": "11.3.0",
+  "model": "qwen3-vl:2b",
+  "options": {
+    "num_ctx": 4096,
+    "temperature": 0,
+    "seed": 41,
+    "num_predict": 768
+  },
+  "xml_sha256": "cda4fcb5b0f13646b5d40739ec2779ba5f39b57ab438a3974664f40a954edc18",
+  "metrics": {
+    "groups": {
+      "static": {
+        "vlm": {
+          "passed": 4,
+          "n": 4,
+          "mean_final_mm": 0.0118
+        },
+        "frozen": {
+          "passed": 4,
+          "n": 4,
+          "mean_final_mm": 0.0118
+        },
+        "rgb": {
+          "passed": 4,
+          "n": 4,
+          "mean_final_mm": 0.0118
+        }
+      },
+      "swap": {
+        "vlm": {
+          "passed": 4,
+          "n": 4,
+          "mean_final_mm": 0.0472
+        },
+        "frozen": {
+          "passed": 0,
+          "n": 4,
+          "mean_final_mm": 236.1156
+        },
+        "rgb": {
+          "passed": 4,
+          "n": 4,
+          "mean_final_mm": 0.0472
+        }
+      },
+      "guard": {
+        "vlm": {
+          "passed": 4,
+          "n": 4
+        },
+        "frozen": {
+          "passed": 3,
+          "n": 4
+        },
+        "rgb": {
+          "passed": 4,
+          "n": 4
+        }
+      }
+    },
+    "episodes": 36,
+    "calls": 21,
+    "correct": 21,
+    "max_joint_rad": 1.592698,
+    "max_command_rate_rad_s": 1.5
+  },
+  "latency_s": {
+    "median": 1.1063,
+    "p95": 1.5128,
+    "max": 1.5223,
+    "sum": 22.4663
+  },
+  "date_local": "2027-01-01",
+  "ollama": "0.40.26",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "cuda_layers": "29/29",
+  "digest": "0635d9d857d497aeadba3d7d27485746c50554446f9f6ec01ef39788221adbe8"
+}

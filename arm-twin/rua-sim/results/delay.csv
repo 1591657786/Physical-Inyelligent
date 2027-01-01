@@ -1,0 +1,5 @@
+id,first_return_ms,switch_ms,second_return_ms,first_decision,second_decision,stale_blocked,stale_applied,passed,visual_mm,final_mm,last_200ms_max_mm
+X1,710,600,1780,stale,move,1,0,1,0.0,0.15201,0.23059
+X2,620,600,1730,stale,move,1,0,1,0.0,0.13493,0.2045
+X3,530,600,1710,move,move,0,0,1,0.0,0.17626,0.26753
+X4,680,600,1790,stale,move,1,0,1,0.0,0.16118,0.2443
